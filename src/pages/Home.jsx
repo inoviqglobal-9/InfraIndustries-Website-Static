@@ -14,7 +14,7 @@ export default function Home() {
     <>
       <SEO
         path="/"
-        description="Explore Kirti Industries infrastructure factors and engineered rubber product solutions across Bridges, Roads & Highways, Buildings, Tunnels, and Industrial applications."
+        description="Explore Kirti Industries infrastructure Sector and engineered rubber product solutions across Bridges, Roads & Highways, Buildings, Tunnels, and Industrial applications."
       />
       <HeroSlider />
       <AboutPreview />

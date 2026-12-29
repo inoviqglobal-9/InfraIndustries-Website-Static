@@ -149,7 +149,7 @@ export default function About() {
                   to="/factors"
                   className="group inline-flex items-center gap-2 rounded-md bg-[#0B1424] px-6 py-3.5 text-sm font-semibold text-white transition hover:bg-[#F97316]"
                 >
-                  <span>Explore Factors</span>
+                  <span>Explore Sector</span>
                   <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                 </Link>
               </div>

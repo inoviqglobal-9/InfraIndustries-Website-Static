@@ -110,7 +110,7 @@ export default function Footer() {
             {/* Our Factors */}
             <div className="lg:col-span-3">
               <h3 className="font-heading text-xs font-bold uppercase tracking-[0.2em] text-[#F97316]">
-                Our Factors
+                Our Sector
               </h3>
               <ul className="mt-5 space-y-3 text-sm text-[#94A3B8]">
                 {factorsData.map((factor) => (

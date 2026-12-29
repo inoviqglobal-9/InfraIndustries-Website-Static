@@ -14,7 +14,7 @@ import {
 export default function Factors() {
   const breadcrumbs = [
     { label: 'Home', path: '/' },
-    { label: 'Factors', path: '/factors' },
+    { label: 'Sector', path: '/factors' },
   ];
 
   return (
@@ -22,14 +22,14 @@ export default function Factors() {
       <SEO
         title="Factors & Product Catalogue"
         path="/factors"
-        description={`Explore ${totalFactorCategories} core infrastructure factor categories — Bridges, Roads & Highways, Buildings, Tunnels, and Industrial — featuring ${totalFactorProducts} specialized engineering products.`}
+        description={`Explore ${totalFactorCategories} core infrastructure factor Sector — Bridges, Roads & Highways, Buildings, Tunnels, and Industrial — featuring ${totalFactorProducts} specialized engineering products.`}
         breadcrumbs={breadcrumbs}
       />
 
       <PageBanner
         eyebrow="Product Catalogue"
-        title="Our Factors"
-        description={`Browse ${totalFactorCategories} specialized infrastructure factor categories encompassing ${totalFactorProducts} engineered rubber and civil infrastructure products.`}
+        title="Our Sector"
+        description={`Browse ${totalFactorCategories} specialized infrastructure Sector encompassing ${totalFactorProducts} engineered rubber and civil infrastructure products.`}
         image="/images/factors/bridges/cover.webp"
         breadcrumbs={breadcrumbs}
       />
@@ -44,14 +44,14 @@ export default function Factors() {
               <div className="flex items-center gap-3">
                 <span className="h-[2px] w-10 bg-[#F97316]" />
                 <span className="text-xs font-semibold uppercase tracking-[0.22em] text-[#F97316]">
-                  Factor Categories
+                  Sector Categories
                 </span>
               </div>
               <h2 className="heading-section mt-4 text-white">
                 Five Core Infrastructure Sectors
               </h2>
               <p className="mt-4 text-base leading-relaxed text-[#CBD5E1]">
-                Select a factor category below to view its complete product range, detailed
+                Select a Sector category below to view its complete product range, detailed
                 descriptions, applications, and enquiry options.
               </p>
             </AnimatedSection>

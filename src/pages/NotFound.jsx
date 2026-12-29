@@ -25,7 +25,7 @@ export default function NotFound() {
           </h1>
           <p className="mt-4 text-base leading-relaxed text-[#94A3B8]">
             The route you requested does not exist or may have been moved. Return to our homepage
-            or browse our infrastructure factors and product catalogue.
+            or browse our infrastructure Sector and product catalogue.
           </p>
           <div className="mt-9 flex flex-wrap items-center justify-center gap-4">
             <Link
@@ -39,7 +39,7 @@ export default function NotFound() {
               to="/factors"
               className="inline-flex items-center gap-2 rounded-md border border-white/20 px-6 py-3.5 text-sm font-semibold text-white transition hover:border-[#F97316] hover:text-[#F97316]"
             >
-              <span>View Factors</span>
+              <span>View Sector</span>
             </Link>
           </div>
         </div>

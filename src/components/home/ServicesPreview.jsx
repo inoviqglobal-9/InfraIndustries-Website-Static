@@ -15,11 +15,11 @@ export default function ServicesPreview() {
             <div className="flex items-center gap-3">
               <span className="h-[2px] w-10 bg-[#F97316]" />
               <span className="text-xs font-semibold uppercase tracking-[0.22em] text-[#F97316]">
-                Our Factors
+                Our Sector
               </span>
             </div>
             <h2 className="heading-section mt-4 text-white">
-              Specialized Infrastructure Factor Categories
+              Specialized Infrastructure Sector Categories
             </h2>
             <p className="mt-4 text-base leading-relaxed text-[#CBD5E1]">
               Explore five focused categories spanning {totalFactorProducts} engineered rubber and
