@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update this sitemap URL when your final production domain is configured.
+Sitemap: https://example.com/sitemap.xml
