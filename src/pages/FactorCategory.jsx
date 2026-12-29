@@ -106,7 +106,7 @@ export default function FactorCategory() {
                   className="inline-flex items-center gap-2 text-sm font-semibold text-[#CBD5E1] transition hover:text-[#F97316]"
                 >
                   <ArrowLeft className="h-4 w-4" />
-                  <span>All Factors</span>
+                  <span>All Sector</span>
                 </Link>
               </div>
             </AnimatedSection>
@@ -195,7 +195,7 @@ export default function FactorCategory() {
               to="/factors"
               className="text-xs font-semibold uppercase tracking-widest text-[#F97316] hover:underline"
             >
-              View All Factors
+              View All Sector
             </Link>
           </div>
 

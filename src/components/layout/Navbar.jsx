@@ -270,7 +270,7 @@ export default function Navbar() {
                                   to="/factors"
                                   className="flex items-center justify-between rounded-md py-2 text-xs font-semibold uppercase tracking-widest text-[#F97316]"
                                 >
-                                  <span>All Factors Overview</span>
+                                  <span>All Sector Overview</span>
                                   <ArrowUpRight className="h-3.5 w-3.5" />
                                 </Link>
                                 {factorsData.map((factor) => (

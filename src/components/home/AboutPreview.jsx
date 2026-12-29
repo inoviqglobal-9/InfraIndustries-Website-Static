@@ -230,7 +230,7 @@ export default function AboutPreview() {
                 className="inline-flex items-center gap-2 text-sm font-semibold text-[#0B1424] transition hover:text-[#F97316]"
               >
 
-                <span>Explore Factors</span>
+                <span>Explore Sector</span>
 
                 <ArrowRight className="h-4 w-4" />
 

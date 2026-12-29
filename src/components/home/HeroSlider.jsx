@@ -201,7 +201,7 @@ export default function HeroSlider() {
                 to="/factors"
                 className="group inline-flex items-center gap-2.5 rounded-md bg-[#F97316] px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-black/25 transition hover:bg-[#EA580C]"
               >
-                <span>Explore Factors</span>
+                <span>Explore Sector</span>
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
               </Link>
               <Link

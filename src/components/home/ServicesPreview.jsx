@@ -32,7 +32,7 @@ export default function ServicesPreview() {
               to="/factors"
               className="group inline-flex items-center gap-2 rounded-md border border-white/20 px-5 py-3 text-sm font-semibold text-white transition hover:border-[#F97316] hover:bg-[#F97316]"
             >
-              <span>All Factors Overview</span>
+              <span>All Sector Overview</span>
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </Link>
           </AnimatedSection>
@@ -66,7 +66,7 @@ export default function ServicesPreview() {
               to="/contact#enquiry-form"
               className="group mt-8 inline-flex w-fit items-center gap-2 rounded-md bg-[#F97316] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#EA580C]"
             >
-              <span>Explore Factors &amp; Quote</span>
+              <span>Explore Sector &amp; Quote</span>
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </Link>
           </AnimatedSection>
