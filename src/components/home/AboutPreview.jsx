@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+﻿import { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, CheckCircle2 } from 'lucide-react';
 import gsap from 'gsap';
@@ -82,7 +82,7 @@ export default function AboutPreview() {
                 <div className="intro-parallax-img h-[112%] w-full -translate-y-[6%]">
 
                   <ImageWithFallback
-                    src="/images/about/about-main.webp"
+                    src="/images/about/about-main.png"
                     alt="Kirti Industries Rubber Profiles Manufacturing"
                     skeletonTone="light"
                     containerClassName="h-full w-full"

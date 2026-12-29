@@ -111,7 +111,7 @@ export default function About() {
               <div className="relative">
                 <div className="aspect-[4/3] overflow-hidden rounded-xl shadow-xl">
                   <ImageWithFallback
-                    src="/images/about/about-main.webp"
+                    src="/images/about/about-main.png"
                     alt="Engineering team planning structural infrastructure works"
                     skeletonTone="light"
                     containerClassName="h-full w-full"
