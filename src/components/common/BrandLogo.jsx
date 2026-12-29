@@ -57,7 +57,7 @@ export default function BrandLogo({ compact = false, lightText = true }) {
           </span>
 
           <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#F97316]">
-            Infrastructure & Civil
+            A company You Can Trust
           </span>
         </div>
       )}

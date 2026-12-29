@@ -8,7 +8,7 @@ import { factorsData } from '../../data/factors';
 const navLinks = [
   { to: '/', label: 'Home' },
   { to: '/about', label: 'About Us' },
-  { to: '/factors', label: 'Factors', hasDropdown: true },
+  { to: '/factors', label: 'Sector', hasDropdown: true },
   { to: '/projects', label: 'Projects' },
   { to: '/contact', label: 'Contact Us' },
 ];
@@ -141,7 +141,7 @@ export default function Navbar() {
                             to="/factors"
                             className="flex items-center justify-between rounded-lg px-3.5 py-2.5 text-xs font-semibold uppercase tracking-widest text-[#F97316] transition hover:bg-white/5"
                           >
-                            <span>All Factors Overview</span>
+                            <span>All Sector Overview</span>
                             <ArrowUpRight className="h-3.5 w-3.5" />
                           </Link>
                           <div className="my-1 h-px bg-white/10" />
