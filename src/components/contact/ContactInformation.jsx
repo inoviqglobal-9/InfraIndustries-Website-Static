@@ -145,10 +145,10 @@ export default function ContactInformation() {
       <div className="mt-10 flex items-start gap-3 rounded-lg border border-white/10 bg-[#132038] p-4 text-xs leading-relaxed text-[#94A3B8]">
         <Info className="mt-0.5 h-4 w-4 shrink-0 text-[#F97316]" />
         <p>
-          All contact details are loaded dynamically from{' '}
-          . Update them once before
-          publishing to production.
-        </p>
+  Connect with Kirti Industries for premium-quality products and reliable infrastructure solutions.
+  Get expert guidance, detailed product information, and customized quotations for your project requirements.
+  Our dedicated team is committed to providing exceptional service and long-term customer satisfaction.
+</p>
       </div>
     </div>
   );
