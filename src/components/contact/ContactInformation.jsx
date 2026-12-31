@@ -146,7 +146,7 @@ export default function ContactInformation() {
         <Info className="mt-0.5 h-4 w-4 shrink-0 text-[#F97316]" />
         <p>
           All contact details are loaded dynamically from{' '}
-          <code className="text-white">src/config/company.js</code>. Update them once before
+          . Update them once before
           publishing to production.
         </p>
       </div>

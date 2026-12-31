@@ -110,9 +110,11 @@ export default function ContactForm() {
         Request a Quote via WhatsApp
       </h2>
       <p className="mt-2 text-sm leading-relaxed text-[#475569]">
-        Complete the form below. No data is stored on our servers â€” your enquiry is formatted into
-        a pre-filled WhatsApp message so you can review and send it directly.
-      </p>
+  Fill out the enquiry form below to connect directly with the owner of
+  Kirti Industries via WhatsApp. Discuss your requirements, explore our
+  products, request a quotation, and receive personalized assistance
+  for your business and infrastructure needs.
+</p>
 
       <form onSubmit={handleSubmit(onSubmit)} noValidate className="mt-8 space-y-5">
         <div className="grid gap-5 sm:grid-cols-2">

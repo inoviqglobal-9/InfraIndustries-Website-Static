@@ -37,7 +37,7 @@ const industries = [
   {
     icon: Landmark,
     title: 'Public Infrastructure',
-    description: 'Civic buildings, institutional campuses, pedestrian underpasses, and regional corridors.',
+    description: 'Civil buildings, institutional campuses, pedestrian underpasses, and regional corridors.',
   },
 ];
 
